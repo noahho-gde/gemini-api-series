@@ -1,9 +1,10 @@
 # Gemini API 實作系列
 
-我是林威宇，正在往 Google Developer Experts（GDE）AI 方向累積公開作品。
-這個 repo 放 Gemini API 系列文章的可跑範例：一篇文章，一個範例，簡單明瞭。
+大家好，我是 Noah Ho，目標是成為 Google Developer Experts（GDE）AI 專家。
 
-學習紀錄每天更新在 Facebook，系列文章整理每週重點，這裡放能實際跑的程式。
+我會寫程式，正在深入學習 Gemini API。參考前輩的路徑，我知道 GDE 不是先申請，而是先累積公開作品、系列文章和社群演講，被看見，推薦才會來。
+
+所以我每天記錄學習、每週寫系列文並放 GitHub 範例，之後進 GDG 社群演講，一步一步往目標前進。歡迎一起交流 Gemini API 和 GenAI。
 
 ## 範例
 
